@@ -973,7 +973,7 @@ export default function SocialDashboard() {
 
   async function handlePostLiveAll() {
     const pendingCount = weekPosts.filter((p) => p.status === "pending_approval").length;
-    if (!confirm(`Post all ${pendingCount} pending posts to Buffer now? Posts over today's 10/day cap will be scheduled for tomorrow onwards.`)) return;
+    if (!confirm(`Post all ${pendingCount} pending posts to Buffer now? Posts over each platform's daily cap (LinkedIn 3, Instagram 3) will be scheduled for later days.`)) return;
     setPostingLiveAll(true);
     try {
       const res = await fetch("/api/social/queue/bulk-publish", {

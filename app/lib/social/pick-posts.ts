@@ -12,7 +12,7 @@
 // Buffer's own limits are 50 posts per 24h on both LinkedIn and Instagram; these caps
 // are deliberately lower so the feeds don't feel spammy.
 
-export const PLATFORM_CAPS: Record<string, number> = { linkedin: 5, instagram: 3 };
+export const PLATFORM_CAPS: Record<string, number> = { linkedin: 3, instagram: 3 };
 export const DEFAULT_PLATFORM_CAP = 3;
 
 export const GUARANTEES = [
