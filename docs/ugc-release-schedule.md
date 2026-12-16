@@ -270,6 +270,30 @@ Malaysia has a train and drives past it, Australia drives in perfect order 🚆 
 
 ---
 
+## Week 12 · Thu 31 Dec: Pakistan vs UK (onboarding and mentorship practices)
+- [ ] Instagram  - [ ] TikTok
+- Approved: 2026-12-17 (Priya; enhanced edit: B-roll cutaways, do/don't captions, pan transitions; closer-framed clips; 64.2 s; made outside the queue, no queue id)
+- Video: https://res.cloudinary.com/dnpcbx89m/video/upload/v1797464413/boardroom-brief/ugc/compiled/priya-2026-12-15_06_pakistan-vs-uk_onboarding-and-mentorship-practices-COMPILED.mp4
+- Article: content/global-office/2026-12-15_06_pakistan-vs-united-kingdom_onboarding-and-mentorship-practices.md
+
+**Instagram**
+```
+In Pakistan your mentor is whoever sits nearest. In Britain it's whoever you remember to ask. 🇵🇰🇬🇧
+
+Pakistan: ask your senior colleague respectfully, build relationships early, learn by observing and doing. UK: ask directly for an induction and a named supervisor, request shadowing, and never guess an acronym.
+
+Full guide on The Alignment Times, link in bio.
+
+#expatlife #movingabroad #pakistan #uk #onboarding #mentorship #workculture #globaloffice
+```
+
+**TikTok**
+```
+In Pakistan your mentor sits nearest, in Britain it's whoever you ask 🇵🇰🇬🇧 Onboarding in Pakistan vs the UK #pakistan #uk #expatlife #workculture #onboarding
+```
+
+---
+
 ## Not ready to post
 - `bb2ae4c7` Jamaica–Finland: pre-identity-swap draft, needs a fresh re-draft.
 - 4 more rows are still `pending_approval` (no video generated yet). Approving any of them spends Hedra credits.

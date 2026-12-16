@@ -1,0 +1,35 @@
+{
+  "hookClip": "Mexico asks you to stay for the second plate. Canada asks you to RSVP. Here's what to do, and what not to, in both.",
+  "countryADosClip": "Mexico. Say yes to a posada. Eat before and then eat again. Greet every relative in the room.",
+  "countryADosScene": "Standing on a path in the Alameda Central park in Mexico City, the white marble Palacio de Bellas Artes with its golden dome clearly visible behind her, strings of festive lights and orange marigold garlands in the trees, warm late afternoon light, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryADosOutfit": "A fitted deep-red embroidered blouse tucked into high-waisted cream trousers, tan leather sandals and small gold earrings.",
+  "countryADosCaptions": [
+    "Say yes to a posada",
+    "Eat, then eat again",
+    "Greet every relative"
+  ],
+  "countryADontsClip": "Mexico. Don't ask what time it will finish. Don't refuse the second plate. Don't treat an altar as a photo prop.",
+  "countryADontsScene": "Standing on a wide dirt path at Teotihuacan, the Pyramid of the Sun clearly visible behind her, dry golden grass, warm golden-hour sky, no tourists or people anywhere in frame, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryADontsOutfit": "A lightweight olive-green utility shirt over a white tee, khaki trousers, tan hiking sneakers and a small silver chain necklace.",
+  "countryADontsCaptions": [
+    "Asking when it ends",
+    "Refusing the second plate",
+    "Altar as a photo prop"
+  ],
+  "countryBDosClip": "Canada. Check your province's holidays. RSVP and arrive roughly on time. Book long weekend travel early.",
+  "countryBDosScene": "Standing on a snowy Toronto waterfront boardwalk in winter, the CN Tower clearly visible behind her across the frozen harbour, crisp clear cold daylight, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryBDosOutfit": "A long cream puffer coat over a chunky grey knit sweater, dark jeans, black waterproof boots, a red wool scarf and small silver studs.",
+  "countryBDosCaptions": [
+    "Check your province",
+    "RSVP, arrive on time",
+    "Book long weekends early"
+  ],
+  "countryBDontsClip": "Canada. Don't assume the whole country is off. Don't bring six unannounced cousins. Don't expect the highway to be empty.",
+  "countryBDontsScene": "Standing on a snow-dusted lawn on Parliament Hill in Ottawa, the Peace Tower and the Gothic Parliament building clearly visible behind her, bare winter trees, mild overcast sky, no people anywhere in frame, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryBDontsOutfit": "A navy wool peacoat over a cream turtleneck, dark slim trousers, black leather boots and a grey scarf.",
+  "countryBDontsCaptions": [
+    "Assuming all off",
+    "Unannounced cousins",
+    "Empty highway"
+  ]
+}

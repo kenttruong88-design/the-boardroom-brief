@@ -1,0 +1,51 @@
+{
+  "article": "content/global-office/2026-12-15_06_pakistan-vs-united-kingdom_onboarding-and-mentorship-practices.md",
+  "script": "reference/priya/pakistan-uk/script.json",
+  "review": "boardroom-brief/ugc-test/compiled-review/priya-pakistan-uk-ENHANCED",
+  "clips": {
+    "hook": {
+      "frame": "(Priya fixed hook backdrop)",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797463572071-hook",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-17"
+    },
+    "country_a_dos": {
+      "frame": "reference/ugc-test/1797461729065-country_a_dos.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797461967744-country_a_dos",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-17",
+      "framing": "closer (mid-thigh)"
+    },
+    "country_a_donts": {
+      "frame": "reference/ugc-test/1797461729065-country_a_donts.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797461967744-country_a_donts",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-17",
+      "framing": "closer (mid-thigh)"
+    },
+    "country_b_dos": {
+      "frame": "reference/ugc-test/1797461729065-country_b_dos.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797461967744-country_b_dos",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-17",
+      "framing": "closer (mid-thigh)"
+    },
+    "country_b_donts": {
+      "frame": "reference/ugc-test/1797461729065-country_b_donts.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797461967744-country_b_donts",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-17",
+      "framing": "closer (mid-thigh)"
+    }
+  }
+}

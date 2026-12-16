@@ -1,0 +1,35 @@
+{
+  "hookClip": "Croatia hands you a key and a family welcome. Austria hands you breakfast at exactly nine. Here's what to do, and what not to, in both.",
+  "countryADosClip": "Croatia. Ask whether the tourist tax is included. Confirm your check-in time with your host. Bring a small gift or a good word for a family host.",
+  "countryADosScene": "Standing on a sunlit stone terrace above Dubrovnik's old town, the terracotta rooftops and the massive city walls clearly visible behind her with the blue Adriatic beyond, warm clear daylight, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryADosOutfit": "A light cornflower-blue linen shirt tucked into cream shorts, tan leather sandals and small gold hoop earrings.",
+  "countryADosCaptions": [
+    "Ask about tourist tax",
+    "Confirm check-in time",
+    "Bring a small gift"
+  ],
+  "countryADontsClip": "Croatia. Don't discover the tourist tax on the last morning. Don't arrive at midnight and expect a welcome. Don't book a coastal hotel for January.",
+  "countryADontsScene": "Standing on an empty stone quay in Rovinj in quiet off-season light, the pastel old town and the bell tower of St Euphemia's church clearly visible behind her, calm grey-blue sea, shuttered cafe fronts with no people anywhere, overcast soft daylight, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryADontsOutfit": "A warm camel wool coat over a cream knit sweater, dark slim jeans, brown leather ankle boots and small pearl studs.",
+  "countryADontsCaptions": [
+    "Tourist tax surprise",
+    "Midnight arrival",
+    "Coastal hotel in January"
+  ],
+  "countryBDosClip": "Austria. Be in time for breakfast. Ask about the guest card for discounts and transport. Respect the quiet hours after ten.",
+  "countryBDosScene": "Standing on a gravel garden path in front of Schönbrunn Palace in Vienna, the yellow palace facade clearly visible behind her, neat green hedges, soft bright morning light, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryBDosOutfit": "A soft rose-pink knit cardigan over a white tee, high-waisted dark trousers, white leather sneakers and small silver studs.",
+  "countryBDosCaptions": [
+    "Be in time for breakfast",
+    "Ask about the guest card",
+    "Respect quiet hours"
+  ],
+  "countryBDontsClip": "Austria. Don't come down at five to ten and complain. Don't hold a party on the balcony. Don't assume the bar is open all night.",
+  "countryBDontsScene": "Standing on a quiet hotel rooftop terrace in Vienna at dusk, the Gothic spire of St. Stephen's Cathedral clearly visible behind her above the rooftops, a few empty tables and chairs softly out of focus, no people anywhere, soft warm evening sky, no signs, posters, logos, billboards or readable text anywhere in frame, no vehicles anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera. Long wavy dark hair.",
+  "countryBDontsOutfit": "A charcoal tailored blazer over a white blouse, black tailored trousers, black leather loafers and small gold stud earrings.",
+  "countryBDontsCaptions": [
+    "Late breakfast complaint",
+    "Balcony party",
+    "Bar open all night"
+  ]
+}
