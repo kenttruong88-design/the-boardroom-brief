@@ -1,0 +1,52 @@
+{
+  "article": "content/out-of-office/2026-12-16_08_malaysia-vs-australia_city-transport-and-commuting-culture.md",
+  "script": "reference/suki/malaysia-australia/script.json",
+  "clips": {
+    "hook": {
+      "frame": "(Suki fixed hook backdrop)",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797443823015-hook",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-16",
+      "note": "user approved clip by eye 2026-12-16"
+    },
+    "country_a_dos": {
+      "frame": "reference/ugc-test/1797443496397-country_a_dos.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797443823015-country_a_dos",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-16",
+      "note": "user approved clip by eye 2026-12-16"
+    },
+    "country_a_donts": {
+      "frame": "reference/ugc-test/1797448827606-country_a_donts.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797449000284-country_a_donts",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-16",
+      "note": "user approved clip by eye 2026-12-16"
+    },
+    "country_b_dos": {
+      "frame": "reference/ugc-test/1797443496397-country_b_dos.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797443823015-country_b_dos",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-16",
+      "note": "user approved clip by eye 2026-12-16"
+    },
+    "country_b_donts": {
+      "frame": "reference/ugc-test/1797446181430-country_b_donts.png",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797446396963-country_b_donts",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-16",
+      "note": "user approved clip by eye 2026-12-16"
+    }
+  },
+  "review": "boardroom-brief/ugc-test/compiled-review/suki-malaysia-australia-ENHANCED"
+}

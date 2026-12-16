@@ -1,0 +1,58 @@
+{
+  "article": "content/out-of-office/2026-11-12_10_switzerland-vs-spain_parks-and-green-space-culture.md",
+  "script": "reference/suki/switzerland-spain/script-v2.json",
+  "clips": {
+    "hook": {
+      "frame": "(Suki fixed hook backdrop)",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795988326485-hook",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795988399/boardroom-brief/ugc-test/ugc-test-1795988326485-hook.mp4"
+    },
+    "country_a_dos": {
+      "frame": "reference/ugc-test/1794779891632-country_a_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795988326485-country_a_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795988481/boardroom-brief/ugc-test/ugc-test-1795988326485-country_a_dos.mp4"
+    },
+    "country_a_donts": {
+      "frame": "reference/ugc-test/1794779891632-country_a_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795988326485-country_a_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795988567/boardroom-brief/ugc-test/ugc-test-1795988326485-country_a_donts.mp4"
+    },
+    "country_b_dos": {
+      "frame": "reference/ugc-test/1795988229861-country_b_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795988326485-country_b_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795988660/boardroom-brief/ugc-test/ugc-test-1795988326485-country_b_dos.mp4"
+    },
+    "country_b_donts": {
+      "frame": "reference/ugc-test/1794779891632-country_b_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795988326485-country_b_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795988773/boardroom-brief/ugc-test/ugc-test-1795988326485-country_b_donts.mp4"
+    }
+  },
+  "compiled": {
+    "approved": true,
+    "approvedOn": "2026-11-29",
+    "durationSec": 67.2,
+    "endcard": "boardroom-brief/ugc/endcard-3s (shared; suki-endcard is the 0.1s bug)",
+    "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795989217/boardroom-brief/ugc/compiled/suki-2026-11-12_10_switzerland-vs-spain_parks-and-green-space-culture-COMPILED.mp4"
+  }
+}

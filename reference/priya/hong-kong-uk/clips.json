@@ -1,0 +1,60 @@
+{
+  "article": "content/global-office/2026-11-27_07_hong-kong-vs-uk_dress-code-and-workplace-formality.md",
+  "script": "reference/priya/hong-kong-uk/script.json",
+  "clips": {
+    "hook": {
+      "frame": "(Priya fixed hook backdrop)",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-06",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1796585744567-hook",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1796585820/boardroom-brief/ugc-test/ugc-test-1796585744567-hook.mp4"
+    },
+    "country_a_dos": {
+      "frame": "reference/ugc-test/1797364417051-country_a_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-15",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797364555861-country_a_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1797364626/boardroom-brief/ugc-test/ugc-test-1797364555861-country_a_dos.mp4",
+      "framing": "closer (mid-thigh)",
+      "eyesChecked": "pass (user, 2026-12-15)"
+    },
+    "country_a_donts": {
+      "frame": "reference/ugc-test/1797364043174-country_a_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-15",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797364555861-country_a_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1797364703/boardroom-brief/ugc-test/ugc-test-1797364555861-country_a_donts.mp4",
+      "framing": "closer (mid-thigh)",
+      "eyesChecked": "pass (user, 2026-12-15)"
+    },
+    "country_b_dos": {
+      "frame": "reference/ugc-test/1797364043174-country_b_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-15",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797364555861-country_b_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1797364782/boardroom-brief/ugc-test/ugc-test-1797364555861-country_b_dos.mp4",
+      "framing": "closer (mid-thigh)",
+      "eyesChecked": "pass (user, 2026-12-15)"
+    },
+    "country_b_donts": {
+      "frame": "reference/ugc-test/1797364043174-country_b_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-12-15",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1797364555861-country_b_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1797364866/boardroom-brief/ugc-test/ugc-test-1797364555861-country_b_donts.mp4",
+      "framing": "closer (mid-thigh)",
+      "eyesChecked": "pass (user, 2026-12-15)"
+    }
+  },
+  "closerFramesScript": "reference/priya/hong-kong-uk/script-closer.json"
+}

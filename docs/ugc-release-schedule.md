@@ -1,7 +1,7 @@
 # Suki UGC video release schedule
 
 Manual uploads to **Instagram Reels** and **TikTok**, **one video per week**, oldest first.
-Pace is set by Hedra credits: 7 finished videos = 7 weeks of runway (through 26 Nov 2026).
+Pace is set by Hedra credits: 9 finished videos = 9 weeks of runway (through 10 Dec 2026).
 
 How to use each week:
 1. Open the MP4 link, right-click → Save video as (or append `?fl_attachment` to force a download).
@@ -170,6 +170,102 @@ Full guide on The Alignment Times, link in bio.
 **TikTok**
 ```
 Sunday is sacred vs Sunday is a hiking trail ⛪🥾 Weekends in the Philippines vs Hong Kong #philippines #hongkong #expatlife #culturedifferences
+```
+
+---
+
+## Week 8 · Thu 3 Dec: Switzerland vs Spain (parks and green space)
+- [ ] Instagram  - [ ] TikTok
+- Approved: 2026-11-29 (hook, 4 country clips, outro, shared 3 s end card; 67 s; made outside the queue, no queue id)
+- Video: https://res.cloudinary.com/dnpcbx89m/video/upload/v1795989217/boardroom-brief/ugc/compiled/suki-2026-11-12_10_switzerland-vs-spain_parks-and-green-space-culture-COMPILED.mp4
+- Article: content/out-of-office/2026-11-12_10_switzerland-vs-spain_parks-and-green-space-culture.md
+
+**Instagram**
+```
+Switzerland mows the lawn before you sit on it. Spain gives you a bench and a reason to stay out past midnight. 🌳🌙
+
+Switzerland: use the equipped picnic areas, clean up completely (ash included), and respect quiet hours and Sunday rest. Spain: treat the plaza as your living room, hike early in summer, and expect it to be loud in the evening.
+
+Full guide on The Alignment Times, link in bio.
+
+#expatlife #movingabroad #switzerland #spain #parks #outdoorlife #culturedifferences #outofoffice
+```
+
+**TikTok**
+```
+Switzerland mows the lawn before you sit on it, Spain gives you a bench and a late night 🌳🌙 Parks in Switzerland vs Spain #switzerland #spain #expatlife #culturedifferences
+```
+
+---
+
+## Week 9 · Thu 10 Dec: Australia vs South Korea (nightlife and social drinking culture)
+- [ ] Instagram  - [ ] TikTok
+- Approved: 2026-12-06 (hook, 4 country clips, outro, shared 3 s end card; 58 s; made outside the queue, no queue id)
+- Video: https://res.cloudinary.com/dnpcbx89m/video/upload/v1796564977/boardroom-brief/ugc/compiled/suki-2026-06-28_03_australia-vs-south-korea_nightlife-and-social-drinking-culture-COMPILED.mp4
+- Article: content/out-of-office/2026-06-28_03_australia-vs-south-korea_nightlife-and-social-drinking-culture.md
+
+**Instagram**
+```
+Australia has a round. South Korea has a ritual. 🍻🇰🇷
+
+Australia: buy your round when it's your turn, say yes to the after-work pub invite, and don't be the one ordering craft beer when everyone has a lager. South Korea: pour for others first, use both hands, and never refuse the first pour at a hweshik or drink faster than the most senior person.
+
+Full guide on The Alignment Times, link in bio.
+
+#expatlife #movingabroad #australia #southkorea #nightlife #afterwork #culturedifferences #outofoffice
+```
+
+**TikTok**
+```
+Australia has a round, South Korea has a ritual 🍻 After-work drinking in Australia vs South Korea #australia #southkorea #expatlife #culturedifferences
+```
+
+---
+
+## Week 10 · Thu 17 Dec: Hong Kong vs UK (dress code and workplace formality)
+- [ ] Instagram  - [ ] TikTok
+- Approved: 2026-12-16 (enhanced edit: B-roll cutaways, do/don't captions, pan transitions; closer-framed clips; 61.7 s; made outside the queue, no queue id)
+- Video: https://res.cloudinary.com/dnpcbx89m/video/upload/v1797441308/boardroom-brief/ugc/compiled/priya-2026-11-27_07_hong-kong-vs-uk_dress-code-and-workplace-formality-COMPILED.mp4
+- Article: content/global-office/2026-11-27_07_hong-kong-vs-uk_dress-code-and-workplace-formality.md
+
+**Instagram**
+```
+Hong Kong wears the jacket. Britain wears the anxiety. 🧥🇬🇧
+
+Hong Kong: dress one notch smarter at first, keep a blazer at your desk for the freezing air conditioning, and wear a jacket for client meetings. UK: skip the tie, but don't mistake relaxed for unwatched.
+
+Full guide on The Alignment Times, link in bio.
+
+#expatlife #movingabroad #hongkong #uk #workwear #dresscode #culturedifferences #globaloffice
+```
+
+**TikTok**
+```
+Hong Kong wears the jacket, Britain wears the anxiety 🧥 Dress codes in Hong Kong vs the UK #hongkong #uk #expatlife #culturedifferences
+```
+
+---
+
+## Week 11 · Thu 24 Dec: Malaysia vs Australia (city transport and commuting culture)
+- [ ] Instagram  - [ ] TikTok
+- Approved: 2026-12-16 (Suki; enhanced edit: B-roll cutaways, do/don't captions, pan transitions; 64.1 s; made outside the queue, no queue id)
+- Video: https://res.cloudinary.com/dnpcbx89m/video/upload/v1797460786/boardroom-brief/ugc/compiled/suki-2026-12-16_08_malaysia-vs-australia_city-transport-and-commuting-culture-COMPILED.mp4
+- Article: content/out-of-office/2026-12-16_08_malaysia-vs-australia_city-transport-and-commuting-culture.md
+
+**Instagram**
+```
+Malaysia built a train and drives past it. Australia drives in perfect order. 🚆🚗🇲🇾🇦🇺
+
+Kuala Lumpur: live near a station, use a stored value card, check traffic before you leave. Sydney: tap on and off, slow down in school zones, keep left on escalators.
+
+Full guide on The Alignment Times, link in bio.
+
+#expatlife #movingabroad #malaysia #australia #commuting #kualalumpur #sydney #outofoffice
+```
+
+**TikTok**
+```
+Malaysia has a train and drives past it, Australia drives in perfect order 🚆 Commuting in KL vs Sydney #malaysia #australia #expatlife #commuting #culturedifferences
 ```
 
 ---

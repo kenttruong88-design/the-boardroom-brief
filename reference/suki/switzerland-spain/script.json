@@ -1,0 +1,35 @@
+{
+  "hookClip": "Switzerland mows the lawn before you sit on it. Spain gives you a bench and a reason to stay out past midnight. Here's what to do — and what not to — in Switzerland and Spain.",
+  "countryADosClip": "Switzerland. Use the equipped picnic areas and clean up completely. Respect quiet hours and Sunday rest. Check the rules posted at the entrance.",
+  "countryADosScene": "A neatly kept Swiss lakeside park beside Lake Zurich, a mown lawn, a wooden picnic table with a stone grill and a stack of firewood beside her, calm blue lake and green hills softly out of focus behind her, no signs, billboards or readable text anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryADosOutfit": "A smart-casual outfit: a fitted sage-green quarter-zip knit top and slim stone-coloured trousers, with white leather sneakers and small silver stud earrings.",
+  "countryADosCaptions": [
+    "Clean up completely",
+    "Respect quiet hours",
+    "Check the posted rules"
+  ],
+  "countryADontsClip": "Switzerland. Don't leave anything behind, including ash. Don't play loud music in a park. Don't assume every lake allows every activity.",
+  "countryADontsScene": "A tidy Swiss alpine meadow picnic area with a wooden bench and a neat stone fire pit, green mountains and a few chalets softly out of focus behind her, no signs, billboards or readable text anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryADontsOutfit": "A light waterproof hiking jacket in navy over a grey t-shirt, with slim charcoal trousers and clean trail shoes.",
+  "countryADontsCaptions": [
+    "Leaving anything behind",
+    "Loud music in a park",
+    "Improvising the rules"
+  ],
+  "countryBDosClip": "Spain. Use the plaza as an extension of your living room. Walk or hike early in summer and avoid midday heat. Join the neighbours, a bench is an invitation.",
+  "countryBDosScene": "A lively Spanish plaza in the early evening with a few trees, a stone fountain and warm terracotta buildings, a wooden bench beside her, families and children softly out of focus in the background, no signs, billboards or readable text anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryBDosOutfit": "A relaxed terracotta-orange linen shirt with rolled sleeves over cream linen trousers, with tan leather sandals and small gold hoop earrings.",
+  "countryBDosCaptions": [
+    "The plaza is your living room",
+    "Walk early, avoid midday heat",
+    "A bench is an invitation"
+  ],
+  "countryBDontsClip": "Spain. Don't expect the plaza to be quiet in the evening. Don't start a long trail at noon. Don't dress for the coast in the Sierra.",
+  "countryBDontsScene": "A dry sunlit hiking trail in the Sierra Nevada mountains of Spain, rocky path and scrubland, distant snow-capped peaks and a hazy blue sky softly out of focus behind her, no signs, billboards or readable text anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryBDontsOutfit": "A light white sleeveless top and short denim shorts with flimsy canvas slip-on shoes and small sunglasses pushed up on her head, as if dressed for the beach.",
+  "countryBDontsCaptions": [
+    "Expecting a quiet plaza",
+    "A long trail at noon",
+    "Beach outfit in the mountains"
+  ]
+}

@@ -2,89 +2,84 @@
   "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1793556439/boardroom-brief/ugc-test/ugc-test-1793555942402-country_b_donts.mp4",
   "duration": 14.68,
   "sheets": {
-    "faces": "https://res.cloudinary.com/dnpcbx89m/image/upload/v1793562630/boardroom-brief/ugc-test/clip-reviews/ugc-test-1793555942402-country_b_donts-faces.jpg",
-    "frames": "https://res.cloudinary.com/dnpcbx89m/image/upload/v1793562271/boardroom-brief/ugc-test/clip-reviews/ugc-test-1793555942402-country_b_donts-frames.jpg"
+    "faces": "https://res.cloudinary.com/dnpcbx89m/image/upload/v1793628166/boardroom-brief/ugc-test/clip-reviews/ugc-test-1793555942402-country_b_donts-faces.jpg",
+    "frames": "https://res.cloudinary.com/dnpcbx89m/image/upload/v1793628167/boardroom-brief/ugc-test/clip-reviews/ugc-test-1793555942402-country_b_donts-frames.jpg",
+    "eyes": "https://res.cloudinary.com/dnpcbx89m/image/upload/v1793628168/boardroom-brief/ugc-test/clip-reviews/ugc-test-1793555942402-country_b_donts-eyes.jpg"
   },
-  "faceMatch": 6,
+  "faceMatch": 5,
   "figure": {
     "match": true,
-    "note": "Curvy hourglass figure held throughout: full bust, narrow tied waist, wide hips and full thighs, consistent with the sheet's full-body panels. Not slimmed in any still."
+    "note": "Curvy hourglass figure throughout, with a full bust, narrow belted waist, wide hips and full thighs. This matches the sheet's full-body panels in every full frame."
   },
   "issues": [
     {
-      "t": 1.9,
-      "kind": "hands",
-      "severity": "minor",
-      "note": "Both arms swing out from her sides at once in a near-mirrored gesture. Her left arm is not resting still."
-    },
-    {
-      "t": 1.9,
-      "kind": "eyes",
-      "severity": "minor",
-      "note": "Heavy-lidded, half-closed look with irises partly covered. Fully open again by 3.4s."
-    },
-    {
-      "t": 3.4,
-      "kind": "hands",
-      "severity": "minor",
-      "note": "Right hand is a motion-smeared blur and the fingers are not clearly formed."
-    },
-    {
-      "t": 3.4,
+      "t": 0.3,
       "kind": "identity",
-      "severity": "minor",
-      "note": "Irises read warmer and more hazel than the reference silver-grey, though still light. The nose tip looks slightly broader than the references."
-    },
-    {
-      "t": 6.6,
-      "kind": "eyes",
-      "severity": "minor",
-      "note": "Lids lowered and gaze dropped below camera. Recovers by 8.1s."
+      "severity": "blocking",
+      "note": "Her irises are light grey/grey-hazel from the start frame onward and stay that way through every open-eye still (e.g. 1.02s, 5.03s, 9.34s, 13.96s). The references show dark brown eyes, so this is a distinctive feature change."
     },
     {
       "t": 6.6,
       "kind": "identity",
       "severity": "minor",
-      "note": "In close-up her face reads broader and less tapered at the chin, with a wider nose. She looks like a similar woman rather than unmistakably the reference."
+      "note": "In the closer framing her face reads broader, with a wider nose tip and heavier jaw than the narrow-nosed, tapered-chin references. She drifts toward a lookalike."
+    },
+    {
+      "t": 0.41,
+      "kind": "eyes",
+      "severity": "blocking",
+      "note": "Mid-blink, the lids are half-lowered with the iris still faintly visible through them. The eyelid looks ghosted."
+    },
+    {
+      "t": 14.27,
+      "kind": "eyes",
+      "severity": "blocking",
+      "note": "One eye is half-closed with the iris showing through the lid while the other stays more open. This is an asymmetric, ghosted lid."
+    },
+    {
+      "t": 7.19,
+      "kind": "eyes",
+      "severity": "minor",
+      "note": "Both lids stall half-closed and then reopen at 7.49s, an incomplete blink."
+    },
+    {
+      "t": 8.42,
+      "kind": "eyes",
+      "severity": "minor",
+      "note": "One eye is noticeably more closed than the other, an uneven lid."
+    },
+    {
+      "t": 5.34,
+      "kind": "eyes",
+      "severity": "minor",
+      "note": "Heavy, lowered lids through 5.34–5.65s."
+    },
+    {
+      "t": 1.9,
+      "kind": "hands",
+      "severity": "minor",
+      "note": "Both arms lift away from her sides and gesture at the same time, roughly mirrored. Her left arm is not at rest."
+    },
+    {
+      "t": 3.4,
+      "kind": "hands",
+      "severity": "minor",
+      "note": "The gesturing right hand is a motion-blurred smear with no readable fingers."
     },
     {
       "t": 6.6,
       "kind": "hands",
       "severity": "minor",
-      "note": "Right hand raised to chest height in a pinch/OK gesture."
-    },
-    {
-      "t": 8.1,
-      "kind": "hands",
-      "severity": "minor",
-      "note": "Right hand held at chest height."
-    },
-    {
-      "t": 9.7,
-      "kind": "eyes",
-      "severity": "minor",
-      "note": "Heavy, half-lowered lids, a sleepy look. Open again by 11.3s."
-    },
-    {
-      "t": 11.3,
-      "kind": "hands",
-      "severity": "minor",
-      "note": "Right hand raised to chest height."
-    },
-    {
-      "t": 12.8,
-      "kind": "hands",
-      "severity": "minor",
-      "note": "Right hand raised to upper chest/shoulder height."
+      "note": "Her right hand is raised to chest height in an OK-sign gesture, not kept at waist height. This repeats at 8.1s and 12.8s."
     },
     {
       "t": 6.6,
       "kind": "camera",
       "severity": "minor",
-      "note": "Gradual push-in. At 0.3s she is full body with feet and space above her head. From 6.6s on her feet are cropped and her head is near the top of the frame. Not static."
+      "note": "The frame pushes in: she is larger in frame and her feet are cropped from about 6.6s, and stay cropped through 9.7–14.4s, compared with the full-length framing at 0.3–5.0s."
     }
   ],
-  "summary": "Background, outfit and figure stay consistent, and the face is a close lookalike. However, in places the face broadens and the eyes warm toward hazel, so she reads as similar rather than unmistakably Priya. The performance repeatedly breaks the brief: chest-height and mirrored gestures, heavy-lidded eyes at 1.9s, 6.6s and 9.7s, and a gradual push-in.",
+  "summary": "The figure, outfit and background stay consistent, but her eyes are grey/light throughout instead of the reference's dark brown. Ghosted half-blinks at 0.41s and 14.27s also block. Hand gestures rise to chest height, both arms move at 1.9s, and there is a mild push-in from about 6.6s.",
   "sampledAt": [
     0.3,
     1.9,
@@ -100,12 +95,12 @@
   "pass": false,
   "runs": [
     {
-      "pass": true,
-      "faceMatch": 7
+      "pass": false,
+      "faceMatch": 5
     },
     {
       "pass": false,
-      "faceMatch": 6
+      "faceMatch": 5
     }
   ]
 }

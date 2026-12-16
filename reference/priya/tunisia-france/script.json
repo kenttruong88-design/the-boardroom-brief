@@ -1,0 +1,35 @@
+{
+  "hookClip": "Tunisia runs on coffee. France runs on lunch. Here's what to do — and what not to — in Tunisia and France.",
+  "countryADosClip": "Tunisia. Accept the coffee or tea before you talk business. Greet each colleague individually. Join the midday break instead of eating alone.",
+  "countryADosScene": "A whitewashed rooftop café terrace in Sidi Bou Said, Tunisia, blue shutters and blue doors on the white walls beside her, the Mediterranean sea and blue sky softly out of focus behind her, no signs, billboards or readable text anywhere in frame, Priya standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryADosOutfit": "A fitted ivory knit midi dress with three-quarter sleeves and a modest round neckline, hugging her curves to just below the knee, with small gold stud earrings and tan flat sandals.",
+  "countryADosCaptions": [
+    "Accept the coffee or tea first",
+    "Greet each colleague individually",
+    "Join the midday break"
+  ],
+  "countryADontsClip": "Tunisia. Don't rush straight to the agenda. Don't turn down a second round of tea too quickly. Don't treat coffee breaks as optional downtime.",
+  "countryADontsScene": "A bright modern office meeting room in Tunis, a window behind her showing low white buildings and the calm water of the Lac de Tunis in the distance, a long table at one side, no signs or readable text anywhere in frame, Priya standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryADontsOutfit": "A fitted rust-orange wrap blouse with three-quarter sleeves tucked into a high-waisted charcoal pencil skirt that hugs her hips, with tan pointed-toe pumps and a fine gold necklace.",
+  "countryADontsCaptions": [
+    "Skipping the small talk",
+    "Declining the second tea",
+    "Coffee breaks as optional"
+  ],
+  "countryBDosClip": "France. Take a real lunch away from your desk. Join the apéro when you're invited. Say bonjour to each colleague individually.",
+  "countryBDosScene": "A sunny Paris café terrace on a street of cream Haussmann buildings with wrought-iron balconies, the Eiffel Tower faintly visible far down the street behind her, no signs, billboards or readable text anywhere in frame, Priya standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryBDosOutfit": "A fitted navy wrap midi dress with three-quarter sleeves and a modest V-neckline, tailored close to her curves to just below the knee, with small gold hoop earrings and nude block-heel pumps.",
+  "countryBDosCaptions": [
+    "Take a real lunch break",
+    "Join the apéro",
+    "Bonjour to each colleague"
+  ],
+  "countryBDontsClip": "France. Don't eat a desk sandwich in front of colleagues. Don't skip the office pot. Don't bring up salary or religion at lunch.",
+  "countryBDontsScene": "A modern open-plan office in Paris La Défense, floor-to-ceiling windows with the Grande Arche and glass towers visible behind her, a few desks softly out of focus, no signs or readable text anywhere in frame, Priya standing facing the camera with a slight angle to her body, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryBDontsOutfit": "A fitted cream silk blouse tucked into a high-waisted black pencil skirt that hugs her hips, with a fine gold necklace and black pointed-toe pumps.",
+  "countryBDontsCaptions": [
+    "Desk sandwiches",
+    "Skipping the office pot",
+    "Salary or religion at lunch"
+  ]
+}

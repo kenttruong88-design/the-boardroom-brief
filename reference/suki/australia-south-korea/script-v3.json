@@ -1,0 +1,35 @@
+{
+  "hookClip": "Australia has a round. South Korea has a ritual. Here's what to do, and what not to, in both.",
+  "countryADosClip": "Australia. Buy your round when it's your turn. Accept the after-work pub invite, because that's where relationships get built.",
+  "countryADosScene": "A warmly lit Australian pub interior, a wooden bar with beer taps softly out of focus behind her, no signs, posters, logos, beer labels or readable text anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryADosOutfit": "A relaxed light-blue chambray shirt with rolled sleeves over a white tee, dark straight jeans, white leather sneakers and small silver hoop earrings.",
+  "countryADosCaptions": [
+    "Buy your round",
+    "Accept the pub invite",
+    "Turn up after work"
+  ],
+  "countryADontsClip": "Australia. Don't order craft beer when everyone has a lager. Don't assume 'a quiet one' means quiet. It never does.",
+  "countryADontsScene": "A sun-bleached Australian bottle shop exterior on a bright afternoon, shelves of bottles softly out of focus through the open door behind her, no signs, posters, logos, beer labels or readable text anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryADontsOutfit": "An olive linen camp-collar shirt with cream linen trousers, tan leather sandals and a thin gold chain necklace.",
+  "countryADontsCaptions": [
+    "Ordering craft alone",
+    "Trusting 'a quiet one'",
+    "Skipping your round"
+  ],
+  "countryBDosClip": "South Korea. Pour for others before yourself, and refill glasses before they empty. Use both hands when receiving a drink.",
+  "countryBDosScene": "A lively Seoul nightlife street at night, soft pink and blue neon glow and warm lit windows of small bars and pubs softly out of focus behind her, a few people walking in the blurred background, exposed so her face and clothes are clearly and evenly lit, no signs, posters, logos, banners, menus or readable text of any kind in any language anywhere in frame, Suki standing facing the camera with her weight on her right leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryBDosOutfit": "A soft grey knit cardigan over a fitted black top, black straight trousers, white sneakers and small pearl stud earrings.",
+  "countryBDosCaptions": [
+    "Pour for others first",
+    "Refill before empty",
+    "Both hands receiving"
+  ],
+  "countryBDontsClip": "South Korea. Don't refuse the first pour at a hweshik. Don't drink faster than the most senior person at the table.",
+  "countryBDontsScene": "Inside a lively Seoul Korean barbecue restaurant on a weeknight after work, warm bright lighting, a table with a built-in grill and small side dishes and plain unlabelled green bottles beside her, groups of colleagues laughing at tables softly out of focus behind her, exposed so her face and clothes are clearly and evenly lit, no signs, posters, logos, banners, menus or readable text of any kind in any language anywhere in frame, Suki standing facing the camera with her weight on her left leg, both arms hanging relaxed at her sides, face and eyes directly toward camera.",
+  "countryBDontsOutfit": "A charcoal tailored blazer over a white silk blouse, black tailored trousers, black leather loafers and small gold stud earrings.",
+  "countryBDontsCaptions": [
+    "Refusing the first pour",
+    "Outpacing the senior",
+    "Pouring for yourself"
+  ]
+}

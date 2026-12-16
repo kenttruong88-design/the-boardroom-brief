@@ -1,0 +1,57 @@
+{
+  "article": "content/out-of-office/2026-06-28_03_australia-vs-south-korea_nightlife-and-social-drinking-culture.md",
+  "script": "reference/suki/australia-south-korea/script-v3.json",
+  "clips": {
+    "hook": {
+      "frame": "(Suki fixed hook backdrop)",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795991109993-hook",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795991180/boardroom-brief/ugc-test/ugc-test-1795991109993-hook.mp4"
+    },
+    "country_a_dos": {
+      "frame": "reference/ugc-test/1795989514888-country_a_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795991109993-country_a_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795991249/boardroom-brief/ugc-test/ugc-test-1795991109993-country_a_dos.mp4"
+    },
+    "country_a_donts": {
+      "frame": "reference/ugc-test/1795989514888-country_a_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795991109993-country_a_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795991329/boardroom-brief/ugc-test/ugc-test-1795991109993-country_a_donts.mp4"
+    },
+    "country_b_dos": {
+      "frame": "reference/ugc-test/1795991915787-country_b_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "note": "remade with nightlife/bar backdrops (neon street; barbecue restaurant)",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795992911713-country_b_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795992986/boardroom-brief/ugc-test/ugc-test-1795992911713-country_b_dos.mp4"
+    },
+    "country_b_donts": {
+      "frame": "reference/ugc-test/1795991915787-country_b_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "note": "remade with nightlife/bar backdrops (neon street; barbecue restaurant)",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795992911713-country_b_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795993061/boardroom-brief/ugc-test/ugc-test-1795992911713-country_b_donts.mp4"
+    }
+  },
+  "compiled": {
+    "approved": "2026-12-06",
+    "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1796564977/boardroom-brief/ugc/compiled/suki-2026-06-28_03_australia-vs-south-korea_nightlife-and-social-drinking-culture-COMPILED.mp4"
+  }
+}

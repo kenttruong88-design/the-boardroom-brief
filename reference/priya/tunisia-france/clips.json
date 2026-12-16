@@ -1,0 +1,68 @@
+{
+  "article": "content/global-office/2026-11-08_05_tunisia-vs-france_office-social-rituals.md",
+  "script": "reference/priya/tunisia-france/script.json",
+  "clips": {
+    "hook": {
+      "frame": "reference/priya/v30-at-grey-c.png",
+      "frameAssetId": "9ae9011b-3fc0-4b0c-91f0-448f6fe77070",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-15",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1794748625335-hook",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1794748699/boardroom-brief/ugc-test/ugc-test-1794748625335-hook.mp4"
+    },
+    "country_a_dos": {
+      "frame": "reference/ugc-test/1794743668844-country_a_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795986389557-country_a_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795986480/boardroom-brief/ugc-test/ugc-test-1795986389557-country_a_dos.mp4"
+    },
+    "country_a_donts": {
+      "frame": "reference/ugc-test/1794743668844-country_a_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795986389557-country_a_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795986557/boardroom-brief/ugc-test/ugc-test-1795986389557-country_a_donts.mp4"
+    },
+    "country_b_dos": {
+      "frame": "reference/ugc-test/1794743668844-country_b_dos.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795986389557-country_b_dos",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795986641/boardroom-brief/ugc-test/ugc-test-1795986389557-country_b_dos.mp4"
+    },
+    "country_b_donts": {
+      "frame": "reference/ugc-test/1795987043490-country_b_donts.png",
+      "model": "together/hedra-character-3",
+      "status": "rendered",
+      "approved": true,
+      "rendered": "2026-11-29",
+      "note": "remade on frame 1 (plants, bright office); replaces 1795986389557 and 1795987172917 versions",
+      "cloudinaryPublicId": "boardroom-brief/ugc-test/ugc-test-1795987444605-country_b_donts",
+      "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795987517/boardroom-brief/ugc-test/ugc-test-1795987444605-country_b_donts.mp4"
+    }
+  },
+  "compiled": {
+    "approved": true,
+    "approvedOn": "2026-11-29",
+    "durationSec": 58.9,
+    "url": "https://res.cloudinary.com/dnpcbx89m/video/upload/v1795988120/boardroom-brief/ugc/compiled/priya-2026-11-08_05_tunisia-vs-france_office-social-rituals-COMPILED.mp4",
+    "order": [
+      "hook",
+      "country_a_dos",
+      "country_a_donts",
+      "country_b_dos",
+      "country_b_donts",
+      "outro",
+      "endcard"
+    ]
+  }
+}
