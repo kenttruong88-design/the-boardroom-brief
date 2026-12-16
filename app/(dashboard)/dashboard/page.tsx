@@ -56,6 +56,12 @@ const LINKS = [
     description: "Review, approve, and preview Suki avatar videos",
   },
   {
+    href: "/editorial/ugc-review",
+    icon: Film,
+    label: "Video review",
+    description: "Newest generated videos straight from Cloudinary, phone-friendly",
+  },
+  {
     href: "/studio",
     icon: Newspaper,
     label: "Sanity Studio",
